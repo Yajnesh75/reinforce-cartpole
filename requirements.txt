@@ -1,0 +1,4 @@
+torch
+gym==0.25.2
+numpy
+matplotlib
